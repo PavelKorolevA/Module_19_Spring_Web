@@ -1,4 +1,4 @@
-package course.web.time;
+package course.web.middle.time;
 
 public interface Clock {
     String showTime();

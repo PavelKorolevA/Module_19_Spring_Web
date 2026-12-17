@@ -1,4 +1,4 @@
-package course.web.greeting;
+package course.web.middle.greeting;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.PostMapping;

@@ -1,4 +1,4 @@
-package course.web.time;
+package course.web.middle.time;
 
 import java.time.OffsetDateTime;
 import org.springframework.stereotype.Component;
